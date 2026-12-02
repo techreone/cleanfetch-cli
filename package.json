@@ -1,0 +1,50 @@
+{
+  "name": "cleanfetch",
+  "version": "0.1.0",
+  "description": "Zero-context CLI for the CleanFetch public data API. Search the catalog, check your balance, and call any endpoint from a terminal.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cleanfetch": "dist/cli.js"
+  },
+  "main": "dist/run.js",
+  "exports": {
+    ".": "./dist/run.js",
+    "./run": "./dist/run.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techreone/cleanfetch-cli.git"
+  },
+  "homepage": "https://cleanfetch.dev/docs/cli-and-agents",
+  "keywords": [
+    "cleanfetch",
+    "cli",
+    "public-data",
+    "api",
+    "web-scraping",
+    "mcp",
+    "agent"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "cleanfetch": "file:cleanfetch-0.1.0.tgz"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@cleanfetch/cli",
+  "version": "0.1.0",
+  "description": "Alias package for the CleanFetch CLI. Same binary, published under the scoped name.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cleanfetch": "bin.js"
+  },
+  "files": ["bin.js", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cleanfetch": "0.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techreone/cleanfetch-cli.git"
+  },
+  "homepage": "https://cleanfetch.dev/docs/cli-and-agents"
+}
