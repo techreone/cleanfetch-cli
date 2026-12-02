@@ -1,4 +1,4 @@
-# cleanfetch
+# cleanfetch-cli
 
 Zero-context CLI for the [CleanFetch](https://cleanfetch.dev) public data API. Search the catalog, check your balance, and call any endpoint from a terminal without reading a thousand API docs into your agent's context window.
 
@@ -11,10 +11,10 @@ Zero-context CLI for the [CleanFetch](https://cleanfetch.dev) public data API. S
 
 ```bash
 # one-off
-npx -y cleanfetch --help
+npx -y cleanfetch-cli --help
 
 # or install it
-npm install -g cleanfetch
+npm install -g cleanfetch-cli
 ```
 
 Create a free key at <https://cleanfetch.dev/settings/apikeys> (30 credits on a first verified OAuth signup).
@@ -22,7 +22,7 @@ Create a free key at <https://cleanfetch.dev/settings/apikeys> (30 credits on a 
 ## Authenticate
 
 ```bash
-npx -y cleanfetch auth
+npx -y cleanfetch-cli auth
 # paste cf_live_...
 ```
 
@@ -37,7 +37,7 @@ export CLEANFETCH_API_KEY=cf_live_...
 ### whoami
 
 ```bash
-npx -y cleanfetch whoami
+npx -y cleanfetch-cli whoami
 # Account: user_...
 # Plan:    free
 # Credits: 30
@@ -46,10 +46,10 @@ npx -y cleanfetch whoami
 ### balance
 
 ```bash
-npx -y cleanfetch balance
+npx -y cleanfetch-cli balance
 # Credits: 30
 
-npx -y cleanfetch balance --json
+npx -y cleanfetch-cli balance --json
 ```
 
 ### search
@@ -57,8 +57,8 @@ npx -y cleanfetch balance --json
 Searches the full catalog for 0 credits and returns operation ids, prices, availability and required params.
 
 ```bash
-npx -y cleanfetch search "youtube transcript"
-npx -y cleanfetch search "company jobs" --platform linkedin --limit 5
+npx -y cleanfetch-cli search "youtube transcript"
+npx -y cleanfetch-cli search "company jobs" --platform linkedin --limit 5
 ```
 
 ### call
@@ -67,17 +67,17 @@ Calls any operation by id or `/v1` path. GET params use `--param`; a JSON body u
 
 ```bash
 # GET
-npx -y cleanfetch call hackernews/top --param limit=3
+npx -y cleanfetch-cli call hackernews/top --param limit=3
 
 # POST
-npx -y cleanfetch call google-trends/interest \
+npx -y cleanfetch-cli call google-trends/interest \
   --json '{"keywords":["cleanfetch","scraping api"]}'
 
 # explicit method
-npx -y cleanfetch call x/profile --param url=https://x.com/openbot --method GET
+npx -y cleanfetch-cli call x/profile --param url=https://x.com/openbot --method GET
 
 # pipe the envelope
-npx -y cleanfetch call hackernews/top --param limit=3 \
+npx -y cleanfetch-cli call hackernews/top --param limit=3 \
   | jq -r '.data.items[].title'
 ```
 
@@ -90,7 +90,7 @@ npx -y cleanfetch call hackernews/top --param limit=3 \
 
 ## For agents
 
-- MCP: `npx -y @cleanfetch/mcp` (stdio) or `https://api.cleanfetch.dev/mcp` (HTTP).
+- MCP: `npx -y cleanfetch-cli-mcp` (stdio) or `https://api.cleanfetch.dev/mcp` (HTTP).
 - Plain-text catalog and retry rules: <https://cleanfetch.dev/skill.md>.
 - Errors and billing boundaries: <https://cleanfetch.dev/docs/errors>.
 - CLI and agent patterns: <https://cleanfetch.dev/docs/cli-and-agents>.

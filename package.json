@@ -1,11 +1,12 @@
 {
-  "name": "cleanfetch",
+  "name": "cleanfetch-cli",
   "version": "0.1.0",
   "description": "Zero-context CLI for the CleanFetch public data API. Search the catalog, check your balance, and call any endpoint from a terminal.",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "cleanfetch": "dist/cli.js"
+    "cleanfetch": "dist/cli.js",
+    "cleanfetch-cli": "dist/cli.js"
   },
   "main": "dist/run.js",
   "exports": {
