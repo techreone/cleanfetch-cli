@@ -90,7 +90,7 @@ npx -y cleanfetch-cli call hackernews/top --param limit=3 \
 
 ## For agents
 
-- MCP: `npx -y cleanfetch-cli-mcp` (stdio) or `https://api.cleanfetch.dev/mcp` (HTTP).
+- MCP: `npx -y cleanfetch-mcp` (stdio) or `https://api.cleanfetch.dev/mcp` (HTTP).
 - Plain-text catalog and retry rules: <https://cleanfetch.dev/skill.md>.
 - Errors and billing boundaries: <https://cleanfetch.dev/docs/errors>.
 - CLI and agent patterns: <https://cleanfetch.dev/docs/cli-and-agents>.

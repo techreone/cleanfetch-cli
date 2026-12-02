@@ -1,6 +1,6 @@
 {
   "name": "cleanfetch-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-context CLI for the CleanFetch public data API. Search the catalog, check your balance, and call any endpoint from a terminal.",
   "license": "MIT",
   "type": "module",
